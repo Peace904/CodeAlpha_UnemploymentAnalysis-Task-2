@@ -1,0 +1,51 @@
+# CodeAlpha – Unemployment Analysis with Python
+
+## 📌 Project Overview
+
+This project was completed as part of the **CodeAlpha Data Science Internship**.
+
+The objective is to analyze unemployment rate data using Python to understand unemployment trends, investigate the impact of COVID-19, and identify patterns that can support economic and social decision-making.
+
+## 🎯 Objectives
+
+* Clean and preprocess unemployment data.
+* Perform exploratory data analysis (EDA).
+* Visualize unemployment trends.
+* Analyze the impact of COVID-19 on unemployment rates.
+* Identify key patterns and insights.
+
+## 🛠️ Tools & Technologies
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Jupyter Notebook
+
+## 📊 Project Workflow
+
+1. Import the dataset.
+2. Clean and preprocess the data.
+3. Perform exploratory data analysis.
+4. Create visualizations.
+5. Analyze unemployment trends.
+6. Draw conclusions and insights.
+
+## 📈 Results
+
+The analysis highlights unemployment trends over time, shows the effects of COVID-19 on employment, and provides insights that may help policymakers and researchers better understand labor market conditions.
+
+## 📂 Project Files
+
+* Dataset
+* Python Notebook (.ipynb)
+* Python Script (.py)
+* Visualizations
+* README.md
+
+## 👨‍💻 Author
+
+**Blessing Kebbie**
+
+**CodeAlpha Data Science Internship**
